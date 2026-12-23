@@ -1,16 +1,20 @@
-## Hi there 👋
+# 你好，我是邹先强 👋
 
-<!--
-**1ZUny/1ZUny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+欢迎来到我的 GitHub 主页。
 
-Here are some ideas to get you started:
+这里会用来记录我正在学习和探索的东西，也会慢慢放上我做的项目和整理好的笔记。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 关于我
+
+- 🌱 正在探索 GitHub 和各种数字工具的用法
+- 📝 喜欢记录和整理，把想法一步步做成作品
+
+## 接下来
+
+- [ ] 完成我的第一个项目
+- [ ] 整理一份学习笔记
+- [ ] 把这里打理成一个能分享给朋友看的个人主页
+
+---
+
+*主页还在建设中，欢迎常来看看。*
